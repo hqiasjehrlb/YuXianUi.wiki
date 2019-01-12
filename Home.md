@@ -1,4 +1,3 @@
-[Home](https://yuxianui.herokuapp.com)
 ## 使用說明
 #### [安裝](#安裝-1)
 #### [設定](#設定-1)
